@@ -216,9 +216,9 @@ export default function ReportClient({ report, shareUrl }: ReportClientProps) {
               BlindspotLab
             </a>
             {' '}·{' '}
-            <a href="https://x.com/mojeebeth" target="_blank" rel="noopener noreferrer"
+            <a href="https://x.com/mojeebdev" target="_blank" rel="noopener noreferrer"
               style={{ color: 'var(--gold-dim)', textDecoration: 'none' }}>
-              @mojeebeth
+              @mojeebdev
             </a>
           </p>
         </footer>

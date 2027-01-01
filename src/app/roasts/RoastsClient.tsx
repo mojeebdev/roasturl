@@ -372,7 +372,7 @@ export default function RoastsClient({ roasts }: Props) {
             Powered by Gemini 2.5 Flash · Built by{' '}
             <a href="https://blindspotlab.xyz" target="_blank" rel="noopener noreferrer" style={{ color: 'var(--gold-dim)', textDecoration: 'none' }}>BlindspotLab</a>
             {' '}·{' '}
-            <a href="https://x.com/mojeebeth" target="_blank" rel="noopener noreferrer" style={{ color: 'var(--gold-dim)', textDecoration: 'none' }}>@mojeebeth</a>
+            <a href="https://x.com/mojeebdev" target="_blank" rel="noopener noreferrer" style={{ color: 'var(--gold-dim)', textDecoration: 'none' }}>@mojeebdev</a>
             {' '}·{' '}
             <a href="https://arcapush.com" target="_blank" rel="noopener noreferrer" style={{ color: 'var(--gold-dim)', textDecoration: 'none' }}>Arcapush</a>
           </p>

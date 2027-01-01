@@ -28,7 +28,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'RoastURL',
     description: 'Drop your URL. Get burned.',
-    creator: '@mojeebeth',
+    creator: '@mojeebdev',
   },
   keywords: ['startup audit', 'AI roast', 'website review', 'startup feedback', 'vibe check', 'roast my startup', 'brutal audit', 'founder feedback'],
 }

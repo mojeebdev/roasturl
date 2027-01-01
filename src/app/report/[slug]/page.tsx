@@ -35,7 +35,7 @@ export async function generateMetadata({ params }: ReportPageProps): Promise<Met
       card: 'summary_large_image',
       title,
       description,
-      creator: '@mojeebeth',
+      creator: '@mojeebdev',
     },
   }
 }
