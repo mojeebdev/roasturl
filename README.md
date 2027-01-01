@@ -2,7 +2,7 @@
 
 > Drop your startup URL. Get a brutal AI audit in seconds.
 
-Built by [@mojeebeth](https://x.com/mojeebeth) · [BlindspotLab](https://blindspotlab.xyz)
+Built by [@mojeebdev](https://x.com/mojeebdev) · [BlindspotLab](https://blindspotlab.xyz)
 
 ## Stack
 - **Frontend**: Next.js 15 + TypeScript + Tailwind

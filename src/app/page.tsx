@@ -277,10 +277,10 @@ export default function HomePage() {
                 onMouseLeave={e => ((e.target as HTMLElement).style.color = 'var(--gold-dim)')}
               >Arcapush</a>
               {' '}·{' '}
-              <a href="https://x.com/mojeebeth" target="_blank" rel="noopener noreferrer" style={{ color: 'var(--gold-dim)', textDecoration: 'none' }}
+              <a href="https://x.com/mojeebdev" target="_blank" rel="noopener noreferrer" style={{ color: 'var(--gold-dim)', textDecoration: 'none' }}
                 onMouseEnter={e => ((e.target as HTMLElement).style.color = 'var(--gold)')}
                 onMouseLeave={e => ((e.target as HTMLElement).style.color = 'var(--gold-dim)')}
-              >@mojeebeth</a>
+              >@mojeebdev</a>
             </p>
             {/* RoastURL's Arcapush listing. The badge is an SVG drawn by arcapush.com (dark version); the image loads
                 with no referrer, and the link keeps its referrer so Arcapush can count the visits RoastURL sends. */}
