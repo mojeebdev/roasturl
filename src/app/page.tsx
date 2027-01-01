@@ -282,6 +282,24 @@ export default function HomePage() {
                 onMouseLeave={e => ((e.target as HTMLElement).style.color = 'var(--gold-dim)')}
               >@mojeebeth</a>
             </p>
+            {/* RoastURL's Arcapush listing. The badge is an SVG drawn by arcapush.com (dark version); the image loads
+                with no referrer, and the link keeps its referrer so Arcapush can count the visits RoastURL sends. */}
+            <a
+              href="https://arcapush.com/startup/developer-tools/roasturl-precision-ai-startup-audit"
+              target="_blank"
+              rel="noopener"
+              style={{ display: 'inline-block', marginTop: '14px', lineHeight: 0 }}
+            >
+              {/* eslint-disable-next-line @next/next/no-img-element -- a remote SVG badge; next/image would only pass it through */}
+              <img
+                src="https://arcapush.com/badge/product/roasturl-precision-ai-startup-audit?theme=dark"
+                alt="RoastURL on Arcapush"
+                height={28}
+                loading="lazy"
+                referrerPolicy="no-referrer"
+                style={{ display: 'block', height: '28px', width: 'auto' }}
+              />
+            </a>
           </footer>
         )}
 
